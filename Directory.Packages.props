@@ -9,7 +9,7 @@
       
     <!-- Samples -->  
     <PackageVersion Include="Spectre.Console" Version="0.57.2" />
-    <PackageVersion Include="System.CommandLine" Version="3.0.0" />
+    <PackageVersion Include="System.CommandLine" Version="3.0.1" />
 
     <!-- Http -->
     <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.0" />
