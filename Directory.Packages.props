@@ -5,15 +5,15 @@
   <ItemGroup>
     <!-- General -->
     <PackageVersion Include="MinVer" Version="8.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.1" />
       
     <!-- Samples -->  
     <PackageVersion Include="Spectre.Console" Version="0.57.2" />
     <PackageVersion Include="System.CommandLine" Version="3.0.0" />
 
     <!-- Http -->
-    <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="11.1.0" />
       
     <!-- Testing -->  
     <PackageVersion Include="xunit.v3" Version="4.0.3" />
@@ -31,8 +31,8 @@
     <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
 
     <!-- AI -->
-    <PackageVersion Include="Microsoft.Extensions.AI" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.Extensions.AI.OpenAI" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.Extensions.AI.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.AI" Version="11.1.0" />
+    <PackageVersion Include="Microsoft.Extensions.AI.OpenAI" Version="11.1.0" />
+    <PackageVersion Include="Microsoft.Extensions.AI.Abstractions" Version="11.1.0" />
   </ItemGroup>
 </Project>
