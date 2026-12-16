@@ -14,9 +14,7 @@
     <PackageReference Include="Microsoft.Extensions.Options" />
   </ItemGroup>
   <ItemGroup>
-    <InternalsVisibleTo Include="DotBahn.Stations.Tests" />
-    <InternalsVisibleTo Include="DotBahn.Telemetry.Tests" />
+    <InternalsVisibleTo Include="DotBahn.Tests.Stations" />
     <InternalsVisibleTo Include="DynamicProxyGenAssembly2" />
-    <InternalsVisibleTo Include="DotBahn.Benchmarks" />
   </ItemGroup>
 </Project>
